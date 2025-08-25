@@ -55,6 +55,7 @@ public class ForgotPasswordController extends HttpServlet{
                 else 
                 {
                 ////System.out.println(Controller.setPassword(newPass,mobileNumber,dob));
+                Controller.setPassword(newPass,mobileNumber,dob);
                 session.setAttribute("Status","Password Re-Set SuccessFul.");
         		////System.out.println();
                 resp.sendRedirect("login");
