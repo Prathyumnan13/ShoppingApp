@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+  <display-name>ShoppingApp</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>Home.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+  
+  <servlet>
+  <servlet-name>Home</servlet-name>
+  <jsp-file>/Login.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>Home</servlet-name>
+  <url-pattern>/login</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>forgot</servlet-name>
+  <jsp-file>/ForgotPassword.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>forgot</servlet-name>
+  <url-pattern>/forgotpassword</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>register</servlet-name>
+  <jsp-file>/Register.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>register</servlet-name>
+  <url-pattern>/register</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>index</servlet-name>
+  <jsp-file>/Home.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>index</servlet-name>
+  <url-pattern>/home</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>buy</servlet-name>
+  <jsp-file>/buy.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>buy</servlet-name>
+  <url-pattern>/buy</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>cart</servlet-name>
+  <jsp-file>/cart.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>cart</servlet-name>
+  <url-pattern>/cart</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>orders</servlet-name>
+  <jsp-file>/orders.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>orders</servlet-name>
+  <url-pattern>/orders</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>profile</servlet-name>
+  <jsp-file>/profile.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>profile</servlet-name>
+  <url-pattern>/profile</url-pattern>
+  </servlet-mapping>
+  
+  
+  <servlet>
+  <servlet-name>delivery</servlet-name>
+  <jsp-file>/Delivery.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>delivery</servlet-name>
+  <url-pattern>/delivery</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>editstatus</servlet-name>
+  <jsp-file>/editStatus.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>editstatus</servlet-name>
+  <url-pattern>/editstatus</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>addProducts</servlet-name>
+  <jsp-file>/AddProducts.jsp</jsp-file>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>addProducts</servlet-name>
+  <url-pattern>/addProducts</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <filter>
+  <filter-name>LoginCheck</filter-name>
+  <filter-class>com.shoppingcart.controller.LoginCheckFilter</filter-class>
+  </filter>
+  
+  <filter-mapping>
+  <filter-name>LoginCheck</filter-name>
+  <url-pattern>/*</url-pattern>
+  </filter-mapping>
+  
+  <filter>
+  <filter-name>EditStatus</filter-name>
+  <filter-class>com.shoppingcart.controller.EditStatus</filter-class>
+  </filter>
+  
+  <filter-mapping>
+  <filter-name>EditStatus</filter-name>
+  <url-pattern>/editstatus</url-pattern>
+  </filter-mapping>
+  
+   <filter>
+  <filter-name>status</filter-name>
+  <filter-class>com.shoppingcart.controller.Status</filter-class>
+  </filter>
+  
+  <filter-mapping>
+  <filter-name>status</filter-name>
+  <url-pattern>/*</url-pattern>
+  </filter-mapping>
+  
+  <filter>
+  <filter-name>RegLogFPFilter</filter-name>
+  <filter-class>com.shoppingcart.controller.RegLogFPFilter</filter-class>
+  </filter>
+  
+  <filter-mapping>
+  <filter-name>RegLogFPFilter</filter-name>
+  <url-pattern>/login</url-pattern>
+  <url-pattern>/register</url-pattern>
+  <url-pattern>/forgotpassword</url-pattern>
+  <url-pattern>/logincheck</url-pattern>
+  <url-pattern>/forgotpasswordcheck</url-pattern>
+  <url-pattern>/registercheck</url-pattern>
+  </filter-mapping>
+  
+</web-app>
